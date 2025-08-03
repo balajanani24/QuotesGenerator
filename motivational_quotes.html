@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motivation quotes</title>
+    <style>
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+    color: #222;
+    padding: 2rem;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  div {
+    max-width: 500px;
+    margin: 1rem auto;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  label strong {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  input[type="radio"] {
+    margin-right: 0.5rem;
+    transform: scale(1.2);
+    cursor: pointer;
+  }
+
+  label {
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  button {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    border: 2px solid #333;
+    background: transparent;
+    color: #333;
+    cursor: pointer;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+  }
+
+  button:hover {
+    background-color: #eee;
+    transform: translateY(-2px);
+  }
+
+.quotes {
+  font-style: italic;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  text-align: center;
+  
+ 
+}
+
+  
+
+    </style>
+  </head>
+  <body>
+    <div>
+    <label><strong>Pick a Day!!!</strong></label
+    ><br /><br />
+
+    <input type="radio" name="days" value="monday" class="days" /><label
+      >Monday</label
+    ><br />
+
+    <input type="radio" name="days" value="tuesday" class="days" /><label
+      >Tuesday</label
+    ><br />
+
+    <input type="radio" name="days" value="wednesday" class="days" /><label
+      >Wednesday</label
+    ><br />
+
+    <input type="radio" name="days" value="thursday" class="days" /><label
+      >Thursday</label
+    ><br />
+
+    <input type="radio" name="days" value="friday" class="days" /><label
+      >Friday</label
+    ><br />
+
+    <input type="radio" name="days" value="saturday" class="days" /><label
+      >Saturday</label
+    ><br />
+
+    <input type="radio" name="days" value="sunday" class="days" /><label
+      >Sunday</label
+    ><br />
+<button onclick="display()">Lets Motivated</button>
+    </div>
+    <div >
+      <p class="quotes"></p>
+    </div>
+
+    
+  </body>
+  <script>
+    let m_quote=document.getElementsByClassName("quotes");
+    const mondayquotes = [
+      "The secret of getting ahead is getting started",
+      "Mondays are for fresh starts and fierce ambition",
+      "Don’t count the days, make the days count",
+      "You don’t have to be great to start, but you have to start to be great",
+      "Success usually comes to those who are too busy to be looking for it",
+      "Wake up with determination. Go to bed with satisfaction",
+      "Even the best weeks start with Monday.",
+      "Action is the foundational key to all success",
+      "New week. New goals. Let’s go",
+      "Let your Monday be stronger than your weekend",
+      "Chase your goals like your life depends on it.",
+      "Hustle until your haters ask if you’re hiring",
+      "Rise up and attack the day with enthusiasm",
+      "You can if you think you can",
+      "No pressure, no diamonds",
+      "The best way to predict the future is to create it.",
+      "Be so good they can’t ignore you",
+      "Slay the Monday dragon.",
+      "Monday is the first chapter in your weekly story",
+      'Work hard. Stay humble. Dream big.',
+      'Storms don’t last forever. Neither do Mondays',
+      'Start where you are. Use what you have. Do what you can',
+      'Mondays are tough only for the weak.',
+      'This week belongs to you',
+      'Focus. Fight. Finish',
+      'Great things never come from comfort zones',
+      'Dream big. Work bigger',
+      'Begin each week with intention',
+      'Make Monday the day you set the tone.',
+      'Step into your power.',
+      'Monday is the fuel; the rest of the week is fire',
+      'Be fearless in the pursuit of what sets your soul on fire.',
+      'monday: fresh coffee and fierce ambition.',
+      'Start strong. Stay strong.',
+      'Today is your chance to build the tomorrow you want.',
+      'Mondays are for bosses.',
+      'Energy is contagious. Stay positive.',
+      'Get up. Get dressed. Show up. Crush it.',
+      'You are capable of amazing things.',
+      'Today is the first step to your best week yet.',
+      'You get what you work for, not what you wish for.',
+      "Monday's struggle is Tuesday's strength.",
+      'It’s not about perfect. It’s about effort.',
+      'Don’t wait for opportunity. Create it.',
+      'You already have everything it takes.',
+      'Let your courage carry you through Monday.',
+      'Hard work pays off ',
+      'Today, be a warrior, not a worrier.',
+      'Conquer today with confidence',
+      'New week. New vibes. New victories.'
+     
+
+    ]
+    
+    const tuesdayquotes = [
+      "The difference between ordinary and extraordinary is that little extra.",
+      "Keep grinding. Stay consistent. Results will come.",
+      "Tuesday: keep the hustle alive.",
+      "Don’t watch the clock; do what it does. Keep going",
+      "Work in silence. Let success make the noise",
+      "The only limit to our realization of tomorrow is our doubts of today",
+      "Your future is created by what you do today, not tomorrow.",
+      "You’re only one decision away from a totally different Tuesday",
+      "Push harder than yesterday if you want a different tomorrow",
+      "You didn’t come this far to only come this far.",
+      "Every champion was once a contender who refused to give up.",
+      "Small steps every day lead to big changes",
+      "The pain you feel today will be the strength you feel tomorrow",
+      "Keep showing up. That's where the magic happens",
+      "A little progress each day adds up to big results.",
+      'Dreams don’t work unless you do.',
+      'Motivation gets you going, but discipline keeps you growing.',
+      'Be relentless in pursuit of your goals.',
+      'Trust the process.',
+      'Tuesday is your runway to success.',
+      'Be a voice, not an echo.',
+      'Nothing changes if nothing changes.',
+      'Outwork yesterday.',
+      'Results happen over time, not overnight.',
+      'Tuesday thoughts become Friday rewards.',
+      'Choose progress over perfection',
+      'Energy flows where attention goes.',
+      'Attack your goals like they owe you money.',
+      'The best view comes after the hardest climb.',
+      'Tuesday is proof that you survived Monday.',
+      'Stay patient. Stay consistent. Stay focused.',
+      'The grind doesn’t stop on Tuesdays.',
+      'Winners focus on winning.',
+      'Be the hardest worker in the room.',
+      'Rise and rise again until you succeed.',
+      'tuesday: One day stronger.',
+      'Keep climbing. Your goal is worth it.',
+      'You can. You will. End of story.',
+      'Don’t downgrade your dream. Upgrade your effort.',
+      'Tuesdays are for trailblazers.',
+      'Effort is the ultimate flex.',
+      'Hard work never goes unnoticed',
+      'Show up. Glow up.',
+      'Every step forward counts.',
+      'Build a life you don’t need a vacation from.',
+      'The hustle is real.',
+      'Keep your eyes on the prize.',
+      'Your work ethic will take you farther than your excuses.',
+      'You’re not behind. You’re building.',
+      'Own your Tuesday.'
+    
+    ];
+    const wednesdayquotes=[
+      'Show the world what you’re made of.',
+      'You’re halfway there. Keep going.',
+      'Greatness is a lot of small things done well.',
+      'Discipline is the bridge between goals and accomplishment.',
+      'You’ve come too far to quit now.',
+      'Every day is a chance to get better.',
+      "You can’t build a reputation on what you're going to do.",
+      "If you're going through hell, keep going",
+      'Fight for your goals.',
+      'Wednesday is your opportunity to rise.',
+      'Stay focused. Stay hungry.',
+      'Success is no accident. Keep working.',
+      'Midweek fuel: grind harder.',
+      'Midweek mindset: grind now, shine later.',
+      'Success loves discipline.',
+      'Progress is progress, no matter how small.',
+      "Keep grinding. You're halfway to the weekend.",
+      'Don’t count the days; make the days count.',
+      'Choose hustle over hesitation',
+      'Hustle in silence. Let your results speak.',
+      "Believe in the work you're doing.",
+      'Work hard. Win hard.',
+      'Take the risk or lose the chance.',
+      'Keep your eyes on the goal, not the clock',
+      'Remember why you started.',
+      'Winners are not people who never fail but who never quit.',
+      'Goals are dreams with deadlines.',
+      'Build the life you want, brick by brick',
+      'You are writing your legacy.',
+      "Step by step, you're getting there.",
+      'Be the reason someone keeps going.',
+      "Don't limit your challenges. Challenge your limits.",
+      'Today’s sweat is tomorrow’s success.',
+      'Wednesday is your runway.',
+      'Break limits. Not promises.',
+      'Work for it more than you talk about it.',
+      "Don't stop. Greatness is near.",
+      'Wake up. Kick ass. Repeat.',
+      'Every hustle counts.',
+      'One more day of discipline, one less day of regret.',
+      'Find your fire and let it burn.',
+      'Grind now, play later.',
+      'A warrior never stops at the halfway point.',
+      'Wednesday warriors finish strong.',
+      'You’re made for more. Prove it.',
+      'Keep building momentum.',
+      'Passion fuels perseverance.',
+      'It’s not over until you win.',
+      'Let today add to your legend.',
+      'Midweek mastery mode: activated'
+
+    ]
+    const thursdayquotes=[
+      "Grind like it’s Monday. Finish like it’s Friday.",
+      'Almost there. Don’t coast.',
+      'Think big. Execute bigger.',
+      'Make Thursday count.',
+      'Every hour counts.',
+      'Get stronger every step of the way.',
+      'Thursday’s grind brings Friday’s shine.',
+      'Don’t slow down now.',
+      'Keep the faith and the focus.',
+      'Work like you mean it.',
+      'Aim high. Hit higher.',
+      'No one said it would be easy. Just worth it.',
+      'Be a finisher.',
+      'One more gear. Push it.',
+      'Elevate everything.',
+      'Make today ridiculously amazing.',
+      'You’re not tired. You’re transforming.','Build momentum.',
+      'Work for your future self.',
+      'Be better than your excuses.',
+      'Choose effort. Choose excellence.',
+      'Rise, grind, repeat.',
+      'Go harder than yesterday.',
+      'You don’t get what you wish for. You get what you work for.',
+      'Own the day.',
+      'Progress over perfection.',
+      'Invest in yourself today.',
+      'Finish the week with no regrets',
+      'Thursday is proof you’ve made it this far.',
+      'Do it with passion or not at all.',
+      'No room for excuses today.',
+      'Crush comfort zones.',
+      'Be the storm that moves things.',
+      'Thursday is a test of your consistency',
+      'Choose your challenge.',
+      'Attack goals like a beast.',
+      'Push past average.',
+      'Stay sharp. Stay driven.',
+      'Keep punching forward.',
+      'The power is in the push.',
+      'Work hard now, relax later.',
+      'Let your hustle be your weapon.',
+      'thursday: the pre-game to victory',
+      'Today is yours to dominate.',
+      'thursday: the pre-game to victory',
+      'Win the day before it begins.',
+      'Push. Persist. Prevail.',
+      'Be relentless today.',
+      'You’ve got this. Own your Thursday.',
+      'Stay with it. Greatness is near.',
+      'Finish this week like a legend.'
+    ]
+    const fridayquotes=[
+      'Celebrate what you’ve overcome.',
+      'Friday is a reward. Make it count',
+      'Every Friday is a victory lap.',
+      'Wrap the week with wins.',
+      'Crush the final stretch.',
+      'Finish strong, start stronger.',
+      'Leave no regrets this week.',
+      'Work hard today, rest well tomorrow.',
+      'Power through the last mile.',
+      'The week’s hustle pays off today.',
+      'Finish what you started.',
+      'End the week on a high note.',
+      'You’re closer than you think.',
+      'Leave a trail of excellence.',
+      'Champions close strong.',
+      'Everything you did this week matters.',
+      'Friday = proof of progress.',
+      'Stay focused till the finish line.',
+      'Great weeks end with effort.',
+      'Don’t coast — conquer.',
+      'Give it your best shot.',
+      'Success is made of Fridays like this.',
+      'Leave it all on the field.',
+      'Friday is for follow-through.',
+      'Put purpose into your last push.',
+      'Make this Friday legendary.',
+      'Finish with pride.',
+      'Earn your weekend.',
+      'Wrap the week with fire.',
+      'Show them how it’s done.',
+      'Chase the finish line.',
+      'One last push.',
+      'Hit your goals. Then go further.',
+      "Friday's grind = future gold.",
+      'Every move today matters.',
+      'Never finish empty-handed.',
+      'Turn your goals into results.',
+      'You didn’t grind all week for nothing.',
+      'Be unstoppable','Stay sharp. Finish clean.',
+      'Don’t let up. Level up.','Win the week.',
+      'Fight for your future.','Your Friday fire starts now.',
+      'Let today be your victory.','Put passion into your progress.',
+      'Friday is for finishers.','No weak ends on the weekend.',
+      'Sign off with success.','You’re the closer. Own it.'
+
+    ]
+    const saturdayquotes=[
+      'Take time to breathe.','Rest is productive',
+      'Today is for healing.','Pause. Reset. Recharge.',
+      'Stillness is strength.','Slow down to speed up.',
+      'Treat yourself kindly.','Unplug to power up.',
+      'Quiet fuels clarity.','Be present. Be peaceful.',
+      'Reflect. Release. Reset.','Self-care is a success strategy.',
+      'Mindful moments matter.','You deserve rest.',
+      'Reset your focus.','Relaxation is renewal',
+      'Refill your tank.','Feed your soul today.',
+      'Restore your energy.','Let today be gentle.',
+      'Today, breathe deeply.','Reflect on your growth.',
+      'Do something that makes you smile.','Take a step back.',
+      'Calm is a superpower.','You can’t pour from an empty cup.',
+      'Make rest a ritual.','Choose peace.',
+      'Recharge your ambition.','Turn down the noise.',
+      'Self-love is Saturday’s goal.','Stillness is where ideas bloom',
+      'Let your mind wander.','Listen to what your body needs.',
+      "Take it easy. You've earned it.",'Today is yours. Own your rest.',
+      'Reconnect with yourself.','Clear your mind. Calm your soul.',
+      'Reflect with grace.','Ease into your greatness.',
+      'Life isn’t a race. Enjoy today.','Your inner peace is priority.',
+      'Pause with purpose.','Balance is the new hustle.',
+      'Simplify your Saturday.','Create space for joy',
+      'Reboot your spirit.','Take pride in resting well.',
+      'Slow Saturdays lead to strong Sundays.','Give yourself grace.'
+    ]
+    const sundayquotes=[
+      'Reflect and reset.','Prepare for the week ahead.',
+      'Plan your success.','Sunday well spent = week well started.',
+      'Center yourself.','Clear your mental clutter.',
+      'Vision fuels victory.','Today is for gratitude.',
+      'Build the life you want.','Invest in reflection.',
+      'Focus on the bigger picture.','Use today to realign.',
+      'Success starts on Sunday','Set intentions, not just plans.',
+      'Prepare. Prioritize. Prosper.','Map out your mission.',
+      'Recharge for greatness.','Mental clarity is Sunday’s gift.',
+      'Anchor your goals.','Reflect on what matters.',
+      'Reconnect with your purpose.','Choose your mindset for Monday.',
+      'Plan with power.','Quiet moments lead to loud victories.',
+      'Review. Refocus. Reignite.','Your next level needs preparation.',
+      'Take time to regroup.','What you do today fuels your future.',
+      'Rest your body. Sharpen your vision.','Sundays create strong starts.',
+      'Recalibrate your dreams.','Create calm before the storm.',
+      'Get inspired to take action.','Reflect with gratitude.',
+      'Breathe in calm. Exhale doubt.','Purpose begins with planning.',
+      'Schedule success.','Build a better week.',
+      'Clarify your goals.','Time to realign your hustle',
+      'Use stillness to find strength','Let vision guide your action.',
+      'Refocus and rise.','Plan with passion.',
+      'Strengthen your strategy.','Dream with discipline.',
+      'Embrace the reset.','Trust your future.',
+      'Sunday is where success begins.','Focus forward.'   
+
+    ]
+
+function display() {
+  const selectedDay = document.querySelector('input[name="days"]:checked');
+  if (!selectedDay) {
+    console.log("No day selected!");
+    return;
+  }
+
+  const dayValue = selectedDay.value;
+  const quoteElement = document.querySelector(".quotes"); // grab the existing <p>
+
+  let quote = "";
+
+  switch (dayValue) {
+    case "monday":
+      quote = getRandomName(mondayquotes);
+      break;
+    case "tuesday":
+      quote = getRandomName(tuesdayquotes);
+      break;
+    case "wednesday":
+      quote = getRandomName(wednesdayquotes);
+      break;
+    case "thursday":
+      quote = getRandomName(thursdayquotes);
+      break;
+    case "friday":
+      quote = getRandomName(fridayquotes);
+      break;
+    case "saturday":
+      quote = getRandomName(saturdayquotes);
+      break;
+    case "sunday":
+      quote = getRandomName(sundayquotes);
+      break;
+  }
+
+  quoteElement.textContent = quote; 
+}
+
+
+
+    function getRandomName(arr) {
+        const index = Math.floor(Math.random() * arr.length);
+        return arr[index];
+    }
+
+  </script>
+</html>
